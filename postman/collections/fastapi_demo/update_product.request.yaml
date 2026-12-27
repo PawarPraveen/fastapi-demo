@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://127.0.0.1:8000/update_product/4
+method: PUT
+body:
+  type: json
+  content: " {\r
+
+    \        \"Id\": 4,\r
+
+    \        \"title\": \"macBook\",\r
+
+    \        \"price\": 800000.65,\r
+
+    \        \"count\": 15\r
+
+    \    }"
+order: 3000

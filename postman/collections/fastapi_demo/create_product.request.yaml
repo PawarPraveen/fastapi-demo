@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://127.0.0.1:8000/new_product
+method: POST
+body:
+  type: json
+  content: " {\r
+
+    \        \"Id\": 4,\r
+
+    \        \"title\": \"earbuds\",\r
+
+    \        \"price\": 800.65,\r
+
+    \        \"count\": 20\r
+
+    \    }"
+order: 1000
